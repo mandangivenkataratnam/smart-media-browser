@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Smart Media Browser</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎬 Smart Media Browser</h1>
+
+<select id="category">
+
+<option value="movies">Movies</option>
+<option value="events">Events</option>
+<option value="books">Books</option>
+
+</select>
+
+<input type="text" id="searchInput" placeholder="Search">
+
+<button id="darkBtn">Dark Mode</button>
+
+</header>
+
+
+<section id="container"></section>
+
+
+<div id="modal" class="modal">
+
+<div class="modal-content">
+
+<h2 id="modalTitle"></h2>
+
+<p id="modalDesc"></p>
+
+<button onclick="bookNow()">Book Now</button>
+
+<button onclick="closeModal()">Close</button>
+
+</div>
+
+</div>
+
+
+<footer>
+
+<h3>Smart Media Browser</h3>
+
+<p>Movies | Events | Books</p>
+
+<p>© 2026</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
